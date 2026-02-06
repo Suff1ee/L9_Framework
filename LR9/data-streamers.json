@@ -1,0 +1,23 @@
+{
+  "streamers": [
+    {
+      "id": "st1",
+      "nickname": "cyber_cat",
+      "followers": 15000,
+      "partner": true,
+      "languages": ["ru", "en"],
+      "joinedAt": "2023-03-10T12:00:00.000Z",
+      "revision": 1
+    },
+    {
+      "id": "st2",
+      "nickname": "retro_player",
+      "followers": 3200,
+      "partner": false,
+      "languages": ["ru"],
+      "joinedAt": "2024-01-05T18:45:00.000Z",
+      "revision": 1
+    }
+  ]
+}
+

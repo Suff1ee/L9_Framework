@@ -1,0 +1,25 @@
+{
+  "streams": [
+    {
+      "id": "s1",
+      "title": "Ranked Valorant grind",
+      "category": "Valorant",
+      "viewers": 540,
+      "isLive": true,
+      "tags": ["ru", "competitive", "fps"],
+      "startedAt": "2024-09-01T18:30:00.000Z",
+      "revision": 1
+    },
+    {
+      "id": "s2",
+      "title": "Just Chatting: Q&A",
+      "category": "Just Chatting",
+      "viewers": 120,
+      "isLive": false,
+      "tags": ["ru", "chill"],
+      "startedAt": "2024-09-02T16:00:00.000Z",
+      "revision": 1
+    }
+  ]
+}
+

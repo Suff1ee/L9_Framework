@@ -1,0 +1,18 @@
+{
+  "name": "L910-Framework",
+  "version": "1.0.0",
+  "description": "Минималистичный веб-фреймворк для Node.js и демо-приложение \"Библиотека\"",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "framework",
+    "http",
+    "learning"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
